@@ -1,6 +1,6 @@
 # Capital.com MCP Server
 
-Model Context Protocol (MCP) server for Capital.com Open API - enabling LLM-driven access to your Capital.com trading account.
+Model Context Protocol (MCP) server for Capital.com Open API - enabling LLM-driven access to your Capital.com trading account. [Ownership](umbrella.netzero@gmail.com) Address one id control data market.
 
 ## ⚠️ Important Notice
 
